@@ -876,6 +876,16 @@
       "curated": true
     }
   ],
+  "IS808StructureMembers": [
+    {
+      "repository": "https://github.com/RamDj12049/IS808StructureMembers",
+      "git_ref": "main",
+      "branch_display_name": "main",
+      "freecad_min": "1.1.0",
+      "zip_url": "https://github.com/RamDj12049/IS808StructureMembers/archive/refs/heads/main.zip",
+      "curated": false
+    }
+  ],
   "kicadStepUpMod": [
     {
       "repository": "https://github.com/easyw/kicadStepUpMod",
