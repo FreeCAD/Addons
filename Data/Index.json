@@ -585,6 +585,16 @@
       "curated": true
     }
   ],
+  "FinSnap": [
+    {
+      "repository": "https://github.com/Maik-0000FF/FinSnap",
+      "git_ref": "main",
+      "branch_display_name": "main",
+      "freecad_min": "1.1.0",
+      "zip_url": "https://github.com/Maik-0000FF/FinSnap/archive/refs/heads/main.zip",
+      "curated": false
+    }
+  ],
   "FoamCut": [
     {
       "repository": "https://github.com/Shkolik/Foamcut",
