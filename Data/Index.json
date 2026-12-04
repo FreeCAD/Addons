@@ -1708,6 +1708,16 @@
       "curated": false
     }
   ],
+  "TurnAround": [
+    {
+      "repository": "https://github.com/Palmstroemen/FreeCAD-script-TurnAround",
+      "git_ref": "main",
+      "branch_display_name": "main",
+      "freecad_min": "0.21.0",
+      "zip_url": "https://github.com/Palmstroemen/FreeCAD-script-TurnAround/archive/refs/heads/main.zip",
+      "curated": false
+    }
+  ],
   "freecad-wakatime": [
     {
       "repository": "https://github.com/Pegoku/freecad-wakatime",
