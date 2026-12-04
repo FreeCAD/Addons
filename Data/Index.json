@@ -1588,6 +1588,16 @@
       "curated": false
     }
   ],
+  "STL2CAD": [
+    {
+      "repository": "https://github.com/JonahAlexanian/stl2cad-freecad",
+      "git_ref": "main",
+      "branch_display_name": "main",
+      "freecad_min": "1.0.0",
+      "zip_url": "https://github.com/JonahAlexanian/stl2cad-freecad/archive/refs/heads/main.zip",
+      "curated": false
+    }
+  ],
   "Supplemental-Materials" : [
     {
       "repository": "https://github.com/FreeCAD/Supplemental-Materials" ,
