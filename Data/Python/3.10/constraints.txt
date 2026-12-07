@@ -36,7 +36,7 @@ cloudpickle==3.1.3
 comtypes==1.5.0
 contourpy==1.3.2
 cpylog==1.6.0
-cryptography==50.0.2
+cryptography==51.0.1
 cycler==0.12.1
 cyclopts==4.25.3
 dataclasses-json==0.6.7
@@ -47,7 +47,7 @@ Deprecated==1.3.1
 distro==1.9.0
 docopt-ng==0.9.0
 docstring_parser==0.18.0
-docutils==0.23
+docutils==0.23.1
 et_xmlfile==2.0.0
 etabs_api==1.2
 exceptiongroup==1.3.2
@@ -60,7 +60,7 @@ geomdl==5.4.1
 glfw==2.11.0
 gmsh==4.15.2
 hyperlink==21.0.0
-idna==3.20
+idna==3.21
 ImageIO==2.38.0
 importlib_metadata==9.0.1
 importlib_resources==7.1.0
@@ -69,7 +69,7 @@ jedi==0.20.1
 joblib==1.6.0
 jsonschema==4.26.0
 jsonschema-specifications==2025.9.1
-kicad-python==0.9.2
+kicad-python==0.9.3
 kiwisolver==1.5.1
 ladybug-comfort==0.19.20
 ladybug-core==0.45.5
@@ -81,8 +81,10 @@ lib3mf==2.5.0
 liblathe==0.6.1
 llvmlite==0.50.0
 lxml==6.2.1
+Mako==1.4.3
 Markdown==3.10.3
 markdown-it-py==4.3.0
+MarkupSafe==3.0.4
 marshmallow==3.26.2
 matplotlib==3.10.9
 matplotlib-inline==0.2.2
@@ -119,7 +121,7 @@ platformdirs==4.12.4
 plotly==7.2.0
 ply==3.11
 pooch==1.9.0
-posthog==8.5.0
+posthog==8.14.0
 prompt_toolkit==3.0.53
 propcache==0.5.4
 protobuf==5.29.6
@@ -139,7 +141,7 @@ pyNastran==1.3.4
 pynng==0.9.0
 PyOpenGL==3.1.10
 pyopenxr==1.1.6501
-pyoptools==0.4.1
+pyoptools==0.4.3
 pyparsing==3.3.3
 pypresence==4.6.2
 pyproj==3.7.1
@@ -186,8 +188,8 @@ tifffile==2025.5.10
 tomli==2.5.0
 traitlets==5.16.1
 trame==4.0.0
-trame-client==4.1.4
-trame-common==1.3.0
+trame-client==4.1.5
+trame-common==1.3.1
 trame-components==2.5.0
 trame-server==4.1.3
 trame-vtk==2.11.17
@@ -206,10 +208,10 @@ vedo==2026.6.3
 vermin==1.9.2
 vtk==9.3.1
 wait_for2==0.4.1
-wcwidth==0.9.5
+wcwidth==0.9.6
 webcolors==24.8.0
 wrapt==2.5.2
-wslink==2.6.0
+wslink==2.7.0
 xarray==2025.6.1
 xgbxml==0.0.10
 xlrd==2.0.2
