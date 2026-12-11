@@ -1058,6 +1058,16 @@
       "curated": true
     }
   ],
+  "MaxProFrame": [
+    {
+      "repository": "https://github.com/sclMAX/MaxProFrame",
+      "git_ref": "release",
+      "branch_display_name": "release",
+      "freecad_min": "1.1.4",
+      "zip_url": "https://github.com/sclMAX/MaxProFrame/archive/refs/heads/release.zip",
+      "curated": false
+    }
+  ],
   "MBDWorkbench": [
     {
       "repository": "https://github.com/ChipsWoodShop/FreeCAD-MBDWorkbench",
