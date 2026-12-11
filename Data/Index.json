@@ -934,6 +934,16 @@
       "curated": false
     }
   ],
+  "LaserBoxTools": [
+    {
+      "repository": "https://github.com/Eskibrew/LaserBoxTools",
+      "git_ref": "main",
+      "branch_display_name": "main",
+      "freecad_min": "1.0.0",
+      "zip_url": "https://github.com/Eskibrew/LaserBoxTools/archive/refs/heads/main.zip",
+      "curated": false
+    }
+  ],
   "lattice2": [
     {
       "repository": "https://github.com/DeepSOIC/Lattice2",
