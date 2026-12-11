@@ -896,6 +896,16 @@
       "curated": false
     }
   ],
+  "KediCAD": [
+    {
+      "repository": "https://github.com/furkanbulus123/KediCAD",
+      "git_ref": "master",
+      "branch_display_name": "master",
+      "freecad_min": "1.1.0",
+      "zip_url": "https://github.com/furkanbulus123/KediCAD/archive/refs/heads/master.zip",
+      "curated": false
+    }
+  ],
   "kicadStepUpMod": [
     {
       "repository": "https://github.com/easyw/kicadStepUpMod",
