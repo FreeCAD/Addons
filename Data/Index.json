@@ -515,6 +515,16 @@
       "curated": true
     }
   ],
+  "EM": [
+    {
+      "repository": "https://github.com/ediloren/EM-Workbench-for-FreeCAD",
+      "git_ref": "master",
+      "branch_display_name": "master",
+      "freecad_min": "1.0.0",
+      "zip_url": "https://github.com/ediloren/EM-Workbench-for-FreeCAD/archive/refs/heads/master.zip",
+      "curated": false
+    }
+  ],
   "EMStudio": [
     {
       "repository": "https://github.com/king-aj3/EMStudioFree",
