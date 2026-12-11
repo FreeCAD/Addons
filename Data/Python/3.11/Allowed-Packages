@@ -55,6 +55,7 @@ ladybug-geometry
 ladybug-radiance
 liblathe
 lxml
+mapbox-earcut
 markdown
 matplotlib
 meshio
@@ -69,6 +70,7 @@ ocp
 olefile
 openexr
 openpyxl
+openskp
 openstudio
 pandas
 pillow
