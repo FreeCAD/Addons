@@ -670,6 +670,16 @@
       "curated": false
     }
   ],
+  "freecad-mcp-plus": [
+    {
+      "repository": "https://github.com/Connor9220/freecad-mcp-plus",
+      "git_ref": "main",
+      "branch_display_name": "main",
+      "freecad_min": "1.1.0",
+      "zip_url": "https://github.com/Connor9220/freecad-mcp-plus/archive/refs/heads/main.zip",
+      "curated": false
+    }
+  ],
   "freecad.optics_design_workbench": [
     {
       "repository": "https://github.com/zaphB/freecad.optics_design_workbench",
