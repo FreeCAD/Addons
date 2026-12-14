@@ -614,6 +614,16 @@
       "curated": true
     }
   ],
+  "FreeCAD-Commons": [
+    {
+      "repository": "https://github.com/FreeCAD/FreeCAD-Commons",
+      "git_ref": "main",
+      "branch_display_name": "main",
+      "zip_url": "https://github.com/FreeCAD/FreeCAD-Commons/archive/refs/heads/main.zip",
+      "freecad_min": "26.3.0",
+      "curated": true
+    }
+  ],
   "FreeCAD-Beginner-Assistant": [
     {
       "repository": "https://github.com/alekssadowski95/FreeCAD-Beginner-Assistant",
