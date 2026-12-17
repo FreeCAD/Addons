@@ -39,7 +39,7 @@ contourpy==1.4.0
 cpylog==1.6.0
 cryptography==51.0.1
 cycler==0.12.1
-cyclopts==5.7.6
+cyclopts==5.8.0
 dataclasses-json==0.6.7
 dbus-fast==5.2.0
 defusedxml==0.7.1
@@ -47,7 +47,7 @@ Deprecated==3.0.1
 distro==1.9.0
 docopt-ng==0.9.0
 docstring_parser==0.18.0
-docutils==0.23.1
+docutils==0.23.2
 et_xmlfile==2.0.0
 etabs_api==1.2
 executing==2.3.0
@@ -70,10 +70,10 @@ jsonschema==4.26.0
 jsonschema-specifications==2025.9.1
 kicad-python==0.9.3
 kiwisolver==1.5.1
-ladybug-comfort==0.19.24
-ladybug-core==0.45.6
+ladybug-comfort==0.19.26
+ladybug-core==0.45.8
 ladybug-display==0.14.5
-ladybug-geometry==1.35.12
+ladybug-geometry==1.35.14
 ladybug-radiance==0.2.13
 lazy-loader==0.6
 lib3mf==2.5.0
@@ -82,7 +82,7 @@ llvmlite==0.50.0
 lxml==6.2.1
 mapbox_earcut==2.1.0
 Markdown==3.11.4
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
 marshmallow==3.26.2
 matplotlib==3.11.2
 matplotlib-inline==0.2.2
@@ -92,7 +92,7 @@ monotonic==1.6
 more-itertools==11.2.1
 mpmath==1.3.0
 msgpack==1.2.4
-multidict==7.2.1
+multidict==7.3.0
 multimethod==1.12
 mypy_extensions==1.2.0
 narwhals==2.31.0
@@ -106,7 +106,7 @@ ocp_gordon==0.3.1
 ocpsvg==0.7.0
 olefile==0.47
 openpyxl==3.1.5
-openskp==1.9.0
+openskp==1.11.0
 openstudio==3.11.0
 packaging==26.4
 pandas==3.1.2
@@ -117,7 +117,7 @@ pillow==13.0.0
 platformdirs==4.15.1
 ply==3.11
 pooch==1.9.0
-posthog==8.17.3
+posthog==8.17.12
 prompt_toolkit==3.0.53
 propcache==0.5.4
 protobuf==5.29.6
@@ -137,7 +137,7 @@ pyNastran==1.3.4
 pynng==0.9.0
 PyOpenGL==4.0.0
 pyopenxr==1.1.6501
-pyparsing==3.3.3
+pyparsing==3.3.4
 pypresence==4.6.2
 pyproj==3.8.0
 pysolar==0.13
@@ -183,9 +183,9 @@ tifffile==2026.12.12
 traitlets==5.16.1
 trame==4.0.0
 trame-client==4.1.5
-trame-common==1.3.1
+trame-common==1.3.2
 trame-components==2.5.0
-trame-server==4.1.3
+trame-server==4.2.0
 trame-vtk==2.11.17
 trame-vuetify==3.3.0
 triangle==20250106
@@ -198,9 +198,9 @@ typish==1.9.3
 tzdata==2026.6
 tzlocal==5.4.5
 ujson==6.1.0
-urllib3==2.8.0
+urllib3==2.8.1
 vedo==2026.6.3
-vermin==1.9.2
+vermin==1.9.3
 vtk==9.6.2
 wcwidth==0.9.6
 webcolors==24.8.0
