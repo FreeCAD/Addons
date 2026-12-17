@@ -1,0 +1,123 @@
+# SPDX-License-Identifier: CC0-1.0
+# SPDX-FileNotice: Part of the FreeCAD project.
+
+#
+#   𝗔𝗹𝗹𝗼𝘄𝗲𝗱 𝗣𝘆𝘁𝗵𝗼𝗻 𝗣𝗮𝗰𝗸𝗮𝗴𝗲𝘀
+#
+#   List of allowed Python packages that
+#   addons can request to be installed.
+#
+
+#
+#   Request new packages to be added at:
+#   https://github.com/FreeCAD/Addons/issues/new?template=Package-Addition.yml
+#
+
+#
+#   Read more details about this file at:
+#   https://github.com/FreeCAD/Addons/blob/main/Documentation/Allowed-Python-Packages.md
+#
+
+#
+#   𝗣𝗮𝗰𝗸𝗮𝗴𝗲𝘀
+#
+
+PyOpenGL
+PyYAML
+aiofiles
+asyncua
+atomicwrites
+autobahn
+awkward
+backoff
+beautifulsoup4
+blinker
+# build123d  Not yet available for Python 3.15 (needs cadquery-ocp)
+# cadquery  Not yet available for Python 3.15 (needs cadquery-ocp)
+# cadquery-ocp  Not yet available for Python 3.15
+capytaine
+certifi
+charset-normalizer
+comtypes
+defusedxml
+distro
+docutils
+etabs-api
+ezdxf
+geomdl
+gmsh
+idna
+# kicad-python  Not yet available for Python 3.15 (needs pynng)
+ladybug-core
+ladybug-comfort
+ladybug-display
+ladybug-geometry
+ladybug-radiance
+liblathe
+lxml
+mapbox-earcut
+markdown
+matplotlib
+meshio
+monotonic
+msgpack
+networkx
+nine
+nodeeditor
+numba
+numpy
+ocp
+olefile
+openexr
+openpyxl
+openskp
+openstudio
+pandas
+pillow
+ply
+posthog
+protobuf
+psutil
+# py-slvs  Not yet available for Python 3.15
+pycollada
+pyfakefs
+# pyg4ometry  Not yet available for Python 3.15
+pygit2
+pyjwt
+pynastran
+pyopenxr
+# pyoptools  Not yet available for Python 3.15
+pypresence
+pyproj
+pysolar
+python-dateutil
+python-docx
+python-dotenv
+pyvista
+pyzmq
+qtpy
+qtrangeslider
+requests
+rhino3dm
+scikit-image
+scikit-learn
+scikit-sparse
+scipy
+scour
+sentry-sdk
+shapely
+six
+streamdeck
+sylvac-measure
+sympy
+trimesh
+# triangle  Not yet available for Python 3.15
+typing-extensions
+tzlocal
+urllib3
+vedo
+vermin
+xgbxml
+xlrd
+xlutils
+xlwt
