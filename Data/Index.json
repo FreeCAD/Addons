@@ -1471,6 +1471,16 @@
       "curated": true
     }
   ],
+  "RobustMCPBridge": [
+    {
+      "repository": "https://github.com/spkane/freecad-addon-robust-mcp-server",
+      "git_ref": "released",
+      "branch_display_name": "released",
+      "freecad_min": "1.0.2",
+      "zip_url": "https://github.com/spkane/freecad-addon-robust-mcp-server/archive/refs/heads/released.zip",
+      "curated": false
+    }
+  ],
   "Rocket": [
     {
       "repository": "https://github.com/davesrocketshop/Rocket",
