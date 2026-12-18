@@ -1574,6 +1574,16 @@
       "curated": true
     }
   ],
+  "SMBS_BendSeq": [
+    {
+      "repository": "https://github.com/Badsmc/SMBS_BendSeq",
+      "git_ref": "main",
+      "branch_display_name": "main",
+      "freecad_min": "1.1.3",
+      "zip_url": "https://github.com/Badsmc/SMBS_BendSeq/archive/refs/heads/main.zip",
+      "curated": false
+    }
+  ],
   "Smooth-Toolsync": [
     {
       "repository": "https://github.com/loobric/smooth-freecad.git",
