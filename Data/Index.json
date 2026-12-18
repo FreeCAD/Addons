@@ -307,6 +307,16 @@
       "curated": true
     }
   ],
+  "ClashCheck": [
+    {
+      "repository": "https://github.com/MoheyElbaz/FreeCAD-ClashCheck",
+      "git_ref": "main",
+      "branch_display_name": "main",
+      "freecad_min": "1.0.0",
+      "zip_url": "https://github.com/MoheyElbaz/FreeCAD-ClashCheck/archive/refs/heads/main.zip",
+      "curated": false
+    }
+  ],
   "ClaudeCodeWB": [
     {
       "repository": "https://github.com/jacquesh82/FreeCAD-ClaudeCode",
