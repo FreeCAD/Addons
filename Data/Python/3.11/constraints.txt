@@ -38,7 +38,7 @@ contourpy==1.3.3
 cpylog==1.6.0
 cryptography==51.0.1
 cycler==0.12.1
-cyclopts==5.8.0
+cyclopts==5.8.1
 dataclasses-json==0.6.7
 dbus-fast==5.2.0
 defusedxml==0.7.1
@@ -56,10 +56,10 @@ frozenlist==1.8.0
 fsspec==2026.9.0
 geomdl==5.5.1
 glfw==2.11.1
-gmsh==4.15.2
+gmsh==5.0.0
 hyperlink==21.0.0
 idna==3.22
-ImageIO==2.38.2
+ImageIO==2.39.0
 importlib_metadata==10.2.0
 importlib_resources==7.1.0
 ipython==9.19.1
@@ -119,11 +119,11 @@ parso==0.8.8
 path==17.1.1
 pexpect==4.9.0
 pillow==13.0.0
-platformdirs==4.15.1
+platformdirs==4.16.0
 plotly==7.2.0
 ply==3.11
 pooch==1.9.0
-posthog==8.17.12
+posthog==8.19.1
 prompt_toolkit==3.0.53
 propcache==0.5.4
 protobuf==5.29.6
@@ -135,7 +135,7 @@ pycollada==0.9.3
 pycparser==3.12
 pyfakefs==6.3.2
 pyg4ometry==1.4.6
-pygit2==1.21.0
+pygit2==1.21.1
 pygltflib==1.16.5
 Pygments==2.21.0
 PyJWT==2.15.1
@@ -176,7 +176,7 @@ shapely==2.2.0
 six==1.17.0
 sniffio==1.3.1
 sortedcontainers==2.4.0
-soupsieve==4.1.5
+soupsieve==4.1.6
 stack-data==0.6.3
 streamdeck==0.10.0
 svgelements==1.9.6
