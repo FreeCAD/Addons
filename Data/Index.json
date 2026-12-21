@@ -506,6 +506,16 @@
       "curated": true
     }
   ],
+  "EasyPDM": [
+    {
+      "repository": "https://github.com/pawelcel/EasyPDM-FreeCAD-Addon",
+      "git_ref": "release",
+      "branch_display_name": "release",
+      "freecad_min": "1.1.0",
+      "zip_url": "https://github.com/pawelcel/EasyPDM-FreeCAD-Addon/archive/refs/heads/release.zip",
+      "curated": false
+    }
+  ],
   "EasyProfileFrame": [
     {
       "repository": "https://github.com/ovo-Tim/EasyProfileFrame",
