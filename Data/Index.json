@@ -543,6 +543,16 @@
       "curated": true
     }
   ],
+  "Evolution": [
+    {
+      "repository": "https://github.com/Connor9220/Evolution",
+      "git_ref": "main",
+      "branch_display_name": "main",
+      "freecad_min": "1.1.0",
+      "zip_url": "https://github.com/Connor9220/Evolution/archive/refs/heads/main.zip",
+      "curated": false
+    }
+  ],
   "ExplodedAssembly": [
     {
       "repository": "https://github.com/JMG1/ExplodedAssembly",
