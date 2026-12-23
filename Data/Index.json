@@ -1098,6 +1098,15 @@
       "curated": true
     }
   ],
+  "MazeluHXWorkbench": [
+    {
+      "repository": "https://github.com/ltt2003m-hash/freecad-mazelu-hx-workbench",
+      "git_ref": "main",
+      "branch_display_name": "main",
+      "zip_url": "https://github.com/ltt2003m-hash/freecad-mazelu-hx-workbench/archive/refs/heads/main.zip",
+      "curated": false
+    }
+  ],
   "MaxProFrame": [
     {
       "repository": "https://github.com/sclMAX/MaxProFrame",
