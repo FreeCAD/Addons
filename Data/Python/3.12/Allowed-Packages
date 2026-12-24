@@ -79,6 +79,7 @@ posthog
 protobuf
 psutil
 py-slvs
+pyclipper
 pycollada
 pyfakefs
 pyg4ometry

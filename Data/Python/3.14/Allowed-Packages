@@ -78,6 +78,7 @@ posthog
 protobuf
 psutil
 # py-slvs Not yet available for Python 3.14
+pyclipper
 pycollada
 pyfakefs
 pyg4ometry
