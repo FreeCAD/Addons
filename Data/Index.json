@@ -1857,6 +1857,16 @@
       "curated": true
     }
   ],
+  "V-Inlay": [
+    {
+      "repository": "https://github.com/Doriangaensslen/v-inlay",
+      "git_ref": "main",
+      "branch_display_name": "main",
+      "freecad_min": "26.3.0",
+      "zip_url": "https://github.com/Doriangaensslen/v-inlay/archive/refs/heads/main.zip",
+      "curated": false
+    }
+  ],
   "Vars": [
     {
       "repository": "https://github.com/mnesarco/Vars",
