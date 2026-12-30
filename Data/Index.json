@@ -1260,6 +1260,16 @@
       "curated": true
     }
   ],
+  "OpenSW": [
+    {
+      "repository": "https://github.com/cehaho/OpenSW-FreeCAD",
+      "git_ref": "main",
+      "branch_display_name": "main",
+      "freecad_min": "1.0.0",
+      "zip_url": "https://github.com/cehaho/OpenSW-FreeCAD/archive/refs/heads/main.zip",
+      "curated": false
+    }
+  ],
   "OpenTheme": [
     {
       "repository": "https://github.com/obelisk79/OpenTheme",
