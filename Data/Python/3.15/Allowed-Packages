@@ -38,6 +38,7 @@ blinker
 capytaine
 certifi
 charset-normalizer
+clinesting
 comtypes
 defusedxml
 distro
